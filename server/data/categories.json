@@ -1,0 +1,8 @@
+[
+  { "id": "cat-1", "name": "Men's Fashion", "slug": "men", "description": "Premium menswear collection", "image": "/images/cat-men.webp", "status": "active", "order": 1, "createdAt": "2024-01-01T00:00:00.000Z" },
+  { "id": "cat-2", "name": "Women's Fashion", "slug": "women", "description": "Elegant women's collection", "image": "/images/cat-women.webp", "status": "active", "order": 2, "createdAt": "2024-01-01T00:00:00.000Z" },
+  { "id": "cat-3", "name": "Shoes", "slug": "shoes", "description": "Premium footwear", "image": "/images/prod-3.webp", "status": "active", "order": 3, "createdAt": "2024-01-01T00:00:00.000Z" },
+  { "id": "cat-4", "name": "Watches", "slug": "watches", "description": "Luxury timepieces", "image": "/images/prod-4.webp", "status": "active", "order": 4, "createdAt": "2024-01-01T00:00:00.000Z" },
+  { "id": "cat-5", "name": "Accessories", "slug": "accessories", "description": "Fashion accessories", "image": "/images/prod-4.webp", "status": "active", "order": 5, "createdAt": "2024-01-01T00:00:00.000Z" },
+  { "id": "cat-6", "name": "Bags", "slug": "bags", "description": "Premium bags and handbags", "image": "/images/prod-5.webp", "status": "active", "order": 6, "createdAt": "2024-01-01T00:00:00.000Z" }
+]

@@ -1,0 +1,23 @@
+{
+  "storeName": "Fashion Bazar",
+  "whatsappNumber": "923076802896",
+  "supportEmail": "fashionbazar533@gmail.com",
+  "address": "Karachi, Pakistan",
+  "facebook": "https://facebook.com/fashionbazar",
+  "instagram": "https://instagram.com/fashionbazar",
+  "tiktok": "",
+  "youtube": "",
+  "metaTitle": "Fashion Bazar — Premium Pakistani Fashion",
+  "metaDescription": "Browse men's, women's, shoes, watches, accessories and bags. Cash on Delivery across Pakistan.",
+  "keywords": "fashion, pakistan, clothing, shoes, bags, accessories",
+  "logo": "",
+  "favicon": "",
+  "adminUsername": "admin",
+  "adminPasswordHash": "$2a$12$1oPhSbJDoX5pYTQ403de.eQEGDBQ0Z4T0QuDLh9q6CHqXUb0YGXI2",
+  "announcementEnabled": true,
+  "announcementText": "Cash on Delivery Available All Over Pakistan  |  Rs. 200 Shipping Charges",
+  "announcementBgColor": "#000000",
+  "announcementTextColor": "#ffffff",
+  "announcementCtaText": "",
+  "announcementCtaLink": ""
+}

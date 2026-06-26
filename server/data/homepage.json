@@ -1,0 +1,21 @@
+{
+  "heroTitle": "Fashion That Defines Your Style",
+  "heroSubtitle": "Premium fashion — delivered across Pakistan.",
+  "heroCtaText": "Shop Now",
+  "heroCtaLink": "/shop",
+  "heroBanners": ["/images/hero.webp"],
+  "featuredProductIds": ["prod-1", "prod-2", "prod-4", "prod-5"],
+  "trendingProductIds": ["prod-2", "prod-5", "prod-8"],
+  "bestSellerProductIds": ["prod-1", "prod-3", "prod-5", "prod-10"],
+  "newArrivalProductIds": [],
+  "showHero": true,
+  "showCategories": true,
+  "showFeatured": true,
+  "showTrending": true,
+  "showBestSellers": true,
+  "showNewArrivals": true,
+  "showReviews": true,
+  "showStats": true,
+  "showNewsletter": true,
+  "showPromoBanner": true
+}
